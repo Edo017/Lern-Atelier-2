@@ -63,7 +63,16 @@ Heute habe ich am Anfang ein bisschen mit AWS gearbeitet, genauer gesagt mit NAT
 
 Heute habe ich mit Tobi weiter an der LB-M426 gearbeitet. Wir wollten nur den Teil mit GitLab/Programmierung machen. Es war schlimm wegen Merge-Problemen, und danach war es auch mühsam mit der RED/GREEN-Phase: das ganze Programm programmieren und danach noch etwas anpassen oder ändern. Ich habe auch bemerkt, dass ich das .NET-Projekt als Webanwendung statt als Konsolenanwendung gemacht habe. Nach 3 Stunden waren wir endlich fertig, und in der restlichen Zeit habe ich mir ein bisschen die Programmiersprache C angeschaut – das war's. Für das nächste Mal werde ich weiter bei C die Basics anschauen und noch M165 repetieren.
 
-### Planung 04.12.2026
+### Planung 11.12.2026
 
-- [ ] C Basics anschauen
-- [ ] M165 repetieren
+- [x] Für Python und JavaScript anmelden
+- [x] Weiter Rust lernen
+
+### Tagesreflexion 11.12.2026
+
+Heute habe ich mich zuerst für den Freifachkurs Programmieren bei Kurse (Python und JavaScript) angemeldet. Danach habe ich ein bisschen meinen Laptop mit VSCodium customized. Anschliessend habe ich ein wenig Rust geübt – Variablen, Datentypen und Input/Output. Am Ende habe ich mich entschieden, ein Projekt zu machen. Was genau, muss ich noch brainstormen; das wäre auch mein Arbeitspaket für das nächste Mal. Heute hatte ich gar keine Probleme.
+
+### Planung 18.12.2026
+
+- [ ] In die Kurse Python und JavaScript einsteigen
+- [ ] Für Projekt eine Idee finden
