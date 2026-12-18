@@ -76,3 +76,9 @@ Heute habe ich mich zuerst für den Freifachkurs Programmieren bei Kurse (Python
 
 - [ ] In die Kurse Python und JavaScript einsteigen
 - [ ] Für Projekt eine Idee finden
+
+### Tagesreflexion 18.12.2026
+
+Heute habe ich mich für das Freifach Programmieren eingeschrieben. Ausserdem habe ich etwas mit Python angefangen und erste Übungen gemacht. Dabei hatte ich keine grossen Schwierigkeiten. Für mein Projekt muss ich aber noch eine konkrete Idee finden, an der ich weiterarbeiten kann. Das wird mein nächstes Ziel.
+
+## Lernperiode Reflexion
