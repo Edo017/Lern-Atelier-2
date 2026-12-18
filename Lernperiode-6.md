@@ -82,3 +82,13 @@ Heute habe ich mich zuerst für den Freifachkurs Programmieren bei Kurse (Python
 Heute habe ich mich für das Freifach Programmieren eingeschrieben. Ausserdem habe ich etwas mit Python angefangen und erste Übungen gemacht. Dabei hatte ich keine grossen Schwierigkeiten. Für mein Projekt muss ich aber noch eine konkrete Idee finden, an der ich weiterarbeiten kann. Das wird mein nächstes Ziel.
 
 ## Lernperiode Reflexion
+
+In dieser Lernperiode habe ich vor allem mit Programmieren verbracht. Ich habe über längere Zeit C++ geübt, zum Beispiel ein Schere-Stein-Papier-Spiel und ein kleines Apfel-Programm geschrieben. Daneben habe ich die Basics in Excel repetiert.
+
+Für die Schule habe ich an M346 gearbeitet und mich auf den LB-1 vorbereitet. Mit Tobi habe ich an der LB-M426 gearbeitet, vor allem am Teil mit GitLab und der Programmierung inklusive TDD (RED/GREEN-Phase). Das war mühsam: Wir hatten Merge-Konflikte, und ich hatte mein .NET-Projekt zuerst versehentlich als Webanwendung statt als Konsolenanwendung erstellt. Trotzdem waren wir nach drei Stunden fertig. Auch mit AWS (NAT und SSH) habe ich mich auseinandergesetzt.
+
+Gegen Ende der Lernperiode habe ich neue Programmiersprachen entdeckt: Ich habe mir die Basics von C angeschaut, dann Rust geübt (Variablen, Datentypen, Input/Output) und meinen Laptop mit VSCodium eingerichtet. Zuletzt habe ich mich für den Freifachkurs Programmieren (Python und JavaScript) angemeldet und mit Python erste Übungen gemacht.
+
+Schwierigkeiten hatte ich meistens nur kleine, etwa bei der Logik vom Computerspieler beim Schere-Stein-Papier-Spiel oder bei den Merge-Konflikten bei der LB-M426. Insgesamt lief die Lernperiode aber gut.
+
+Für die nächste Lernperiode möchte ich in die Kurse Python und JavaScript einsteigen und eine konkrete Projektidee finden, an der ich weiterarbeiten kann. Das ist mein nächstes Ziel.
